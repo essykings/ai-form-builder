@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* App.css */
+.k-form-field-wrap,
+.k-input,
+.k-textbox,
+.k-maskedtextbox,
+.k-multiselect,
+.k-upload,
+.k-checkbox,
+.k-switch,
+.k-dropdownlist,
+.k-combobox,
+.k-autocomplete,
+/* .k-datepicker, */
+/* .k-timepicker, */
+.k-datetimepicker,
+.k-daterangepicker {
+  transition: none !important;
+  animation: none !important;
+}
+
+.k-form-container {
+  text-align: left; /* Make everything inside align left */
+}
+
+.k-form-container h3 {
+  text-align: left; /* Title aligned left */
+  margin-bottom: 20px;
+}
+
+.k-form-field label {
+  display: block;     /* Force label to take full width */
+  text-align: left;   /* Align text to left */
+  margin-bottom: 5px; /* Optional spacing */
+}
