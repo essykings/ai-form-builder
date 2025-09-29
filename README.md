@@ -1,16 +1,55 @@
-# React + Vite
+# KendoReact Form Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite project that allows users to dynamically generate and preview forms using **KendoReact Free UI components**. The project demonstrates how to integrate multiple KendoReact components, including inputs, dropdowns, date pickers, file uploads, and more, to build fully functional and accessible forms.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Generate forms dynamically from user input.
+- Supports multiple KendoReact components:
+  - Text, email, password, textarea, masked inputs
+  - Numeric inputs, sliders, switches, ratings, color pickers
+  - Dropdowns, multi-selects, combo boxes, autocomplete
+  - Date and time pickers
+  - File uploads
+  - Notifications
+- Live form preview and code view
+- Integrated OpenAI API for AI-powered form suggestions
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+You can try the live demo here: [StackBlitz Project](https://stackblitz.com/edit/vitejs-vite-9rk9pkds)  
+
+
+---
+
+## KendoReact Components Used
+
+- **Layout & Navigation:** `TabStrip`, `TabStripTab`
+- **Dialogs & Actions:** `Dialog`, `DialogActionsBar`, `Button`
+- **Inputs:** `Input`, `TextArea`, `TextBox`, `MaskedTextBox`, `NumericTextBox`, `Checkbox`, `RadioButton`, `Switch`, `Slider`, `RangeSlider`, `Rating`, `ColorPicker`
+- **Dropdowns & Selects:** `DropDownList`, `MultiSelect`, `ComboBox`, `AutoComplete`
+- **Date & Time:** `DatePicker`, `TimePicker`, `DateTimePicker`, `DateRangePicker`
+- **File Upload:** `Upload`
+- **Forms:** `Form`, `FormElement`, `Field`
+- **Labels & Helpers:** `Label`, `Hint`, `Error`
+- **Indicators:** `Loader`
+- **Notifications:** `Notification`, `NotificationGroup`
+
+---
+
+## Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/your-username/your-repo.git
+cd your-repo
+
+# Install dependencies
+npm install
+
+# Run the development server
+npm run dev
